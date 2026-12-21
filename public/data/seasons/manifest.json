@@ -6,22 +6,6 @@
     "Variant_2A_DynamicWeights",
     "Variant_3A_K_pace"
   ],
-  "lastSyncIso": "2026-12-15T01:02:41.765Z",
-  "seasons": [
-    {
-      "year": 2022,
-      "roundsCount": 22,
-      "updatedAt": "2026-12-15T01:02:36.721Z"
-    },
-    {
-      "year": 2023,
-      "roundsCount": 22,
-      "updatedAt": "2026-12-15T01:02:38.581Z"
-    },
-    {
-      "year": 2024,
-      "roundsCount": 24,
-      "updatedAt": "2026-12-15T01:02:40.407Z"
-    }
-  ]
+  "lastSyncIso": "2026-12-21T14:39:23.119Z",
+  "seasons": []
 }
